@@ -1,0 +1,2 @@
+# weather
+reading temp/pressure
